@@ -1,0 +1,52 @@
+.lista-contactos-container {
+    width: 100%;
+}
+
+.lista-contactos {
+  list-style: none;
+  padding: 0;
+}
+
+.contacto-item {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #36373d;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+.contacto-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.contacto-nombre {
+  font-size: 1.4rem;
+  margin: 0 0 5px 0;
+}
+
+.contacto-detalle {
+  font-size: 0.95rem;
+  color: #ccc;
+  margin: 1px 0;
+}
+
+.btn-eliminar {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-eliminar:hover {
+  background-color: #0056b3;
+}
